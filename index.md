@@ -46,7 +46,7 @@ During my time at Zama, I notably built the foundations of **CONCRETE** and **TF
 ## 🎤 Recent Talks
 - **Homomorphic Encryption and Bootstrapping for Real Matrices over Conjugate-Invariant Rings**, December 2026 at the [_PQC-FHE 2026 (Hong Kong)_](https://pqc-fhe-workshop.github.io/PQC-FHE-2026/) with I. Chillotti, [slides](https://github.com/damienligier/damienligier.github.io/blob/main/pdf/2026-12-07_slides.pdf).
 - **FHE in 2026: Possibilities, Limits, and Recent Directions**, June 2026 at the _Workshop on Fully Homomorphic Encryption, Institute of Information Engineering CAS (Beijing, China)_ with I. Chillotti.
-- **Fully Homomorphic Encryption - ML Applications and New Directions**, July 2024 at __PET Meetup (Seoul, Korea)_ with I. Chillotti.
+- **Fully Homomorphic Encryption - ML Applications and New Directions**, July 2024 at _PET Meetup (Seoul, Korea)_ with I. Chillotti.
 - **Faster Secret Keys for (T)FHE**, July 2024 at _Normandie 2024 (Caen, France)_.
 - **An Overview of FHE, TFHE and Concrete Framework**, September 2023 at _Cryptography and Coding Theory (Perugia, Italy)_ with I. Chillotti.
 - **Parameter Optimization & Larger Precision for (T)FHE**, June 2023 at _Journées Nationales 2023 du GDR Sécurité Informatique (Campus Cyber, Paris, France)_ with I. Chillotti.
