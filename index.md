@@ -44,6 +44,7 @@ During my time at Zama, I notably built the foundations of **CONCRETE** and **TF
 - **Information Leakage Analysis of Inner-Product Functional Encryption based Data Classification**, S. Carpov, C. Fontaine, D. Ligier & R. Sirdey, _PST 2017._
 
 ## 🎤 Recent Talks
+- **Homomorphic Encryption and Bootstrapping for Real Matrices over Conjugate-Invariant Rings**, December 2026 at the [_PQC-FHE 2026 (Hong Kong)_](https://pqc-fhe-workshop.github.io/PQC-FHE-2026/) with I. Chillotti.
 - **FHE in 2026: Possibilities, Limits, and Recent Directions**, June 2026 at the _Workshop on Fully Homomorphic Encryption, Institute of Information Engineering CAS (Beijing, China)_ with I. Chillotti.
 - **Fully Homomorphic Encryption - ML Applications and New Directions**, July 2024 at __PET Meetup (Seoul, Korea)_ with I. Chillotti.
 - **Faster Secret Keys for (T)FHE**, July 2024 at _Normandie 2024 (Caen, France)_.
