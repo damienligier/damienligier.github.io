@@ -53,7 +53,7 @@ During my time at Zama, I notably built the foundations of **CONCRETE** and **TF
 - **Parameter Optimization & Larger Precision for (T)FHE**, June 2023 at _Journées Nationales 2023 du GDR Sécurité Informatique (Campus Cyber, Paris, France)_ with I. Chillotti.
 - **Parameter Optimization and Larger Precision for (T)FHE**, March 2023 at _FHE.org 2023 (Tokyo, Japan)_ with S. Tap.
 - **Parameter Optimization & Larger Precision for (T)FHE**, March 2023 at the _6th HomomorphicEncryption.org Standards Meeting (Seoul, South Korea)_ with I. Chillotti.
-- **An overview of the Concrete Framework**, September 2022 at the _5th HomomorphicEncryption.org Standards Meeting (Geneva, Switzerland)_ with I. Chillotti.
+- **An overview of the Concrete Framework**, September 2022 at the _5th HomomorphicEncryption.org Standards Meeting (Geneva, Switzerland)_ with I. Chillotti, [link](https://homomorphicencryption.org/5th-homomorphicencryption-org-standards-meeting/).
 - **Improved Programmable Bootstrapping with Larger Precision and Efficient Arithmetic Circuits for TFHE**, December 2021 at _Asiacrypt 2021_ with I. Chillotti, J.-B. Orfila & S. Tap.
 
 ## 🖇️ Program Committees

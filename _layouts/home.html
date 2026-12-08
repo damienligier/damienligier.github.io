@@ -188,6 +188,26 @@
       background-color: rgba(178, 106, 67, 0.08);
     }
 
+    /* links whose label is swapped for a Lucide icon (paper / slides / link) */
+    a.icon-link {
+      border-bottom: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      vertical-align: -0.18em;
+      width: 1.55em;
+      height: 1.3em;
+      border-radius: 6px;
+      margin: 0 .04em;
+    }
+    a.icon-link:hover {
+      background-color: rgba(178, 106, 67, 0.14);
+    }
+    a.icon-link svg {
+      width: 1.04em;
+      height: 1.04em;
+    }
+
     /* ---------- footer ---------- */
     footer {
       margin-top: 4rem;
@@ -239,6 +259,22 @@
     document.addEventListener('DOMContentLoaded', function () {
       var content = document.querySelector('.content');
       if (!content) return;
+
+      // Replace textual link labels ("paper", "slides", "link") with Lucide icons.
+      var ICONS = {
+        paper: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></svg>',
+        slides: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V3"/><path d="m7 21 5-5 5 5"/></svg>',
+        link: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"/></svg>'
+      };
+      Array.prototype.slice.call(content.querySelectorAll('a')).forEach(function (a) {
+        var label = a.textContent.trim().toLowerCase();
+        if (ICONS.hasOwnProperty(label)) {
+          a.classList.add('icon-link');
+          a.setAttribute('aria-label', label);
+          a.setAttribute('title', label);
+          a.innerHTML = ICONS[label];
+        }
+      });
 
       var current = null;
       Array.prototype.slice.call(content.children).forEach(function (el) {
